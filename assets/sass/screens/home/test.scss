@@ -1,0 +1,78 @@
+.test {
+  margin-top: 80px;
+  &__content {
+    &__el {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 8px;
+      &__title {
+        @include title($black, 600);
+        font-size: 38px;
+      }
+      &__text {
+        @include text($color);
+      }
+    }
+
+    &__lvl{
+        margin-top: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .designer{
+            width: 360px;
+            height: 270px;
+            background-color: $white;
+            box-shadow: $website-shadow;
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            transition: all 0.4s ease;
+            &:hover{
+                transform: scale(1.05);
+            }
+            &__icon{
+                display: flex;
+               margin-top: 10px;
+               margin-left: 10px;
+            }
+            &__text{
+                display: flex;
+                text-align: center;
+                font-size: 16px;
+                font-weight: 400;
+                color: $color;
+            }
+            &__img{
+                width: 64px;
+                height: 64px;
+                object-fit: cover;
+                display: flex;
+                flex-direction: column;
+                margin-left: 20px;
+               &__img{
+                margin-left: 30px;
+               }
+                &__subtitle{
+                    display: flex;
+                    text-align: center;
+                    margin-left: 80px;
+                    margin-top: -45px;
+                    font-weight: 500;
+                    font-size: 18px;
+                    color: $btn-bg;
+                    min-width: 150px;
+                 }
+                 &__text{
+                    margin-left: 80px;
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: #30444E;
+                    min-width: 150px;
+                 }
+            }
+        }
+    }
+  }
+}

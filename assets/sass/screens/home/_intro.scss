@@ -1,0 +1,65 @@
+.intro {
+  margin-top: 80px;
+  background-color: $bg-color;
+
+  .intro__content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    &__el{
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      .title{
+        @include title($white, 600);
+        font-size: 40px;
+      }
+      .text{
+        @include text($white);
+        max-width: 600px;
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: 400;
+      }
+      .link{
+        width: 175px;
+        height: 60px;
+        background-color: $blue;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $white;
+        transition: all 0.3s ease;
+       &:hover{
+        background-color: $white;
+        color: $black;
+       }
+       &:active{
+        transform: scale(0.95);
+       }
+
+       
+      }
+      .right{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+       }
+      p{
+       color: $blue;
+
+       span{
+        color: $white;
+       }
+      }
+    }
+  }
+
+  .figma{
+    width: 476px;
+    height: 550px;
+    object-fit: cover;
+  }
+}

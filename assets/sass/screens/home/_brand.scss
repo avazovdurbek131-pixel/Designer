@@ -1,0 +1,112 @@
+.brand {
+  margin-top: 80px;
+  &__content {
+    &__el {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 8px;
+      &__title {
+        @include title($black, 600);
+        font-size: 38px;
+      }
+      &__text {
+        @include text($color);
+      }
+    }
+    &__website{
+      margin-top: 80px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      .gogle{
+        margin-top: -10px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 360px;
+        height: 200px;
+        background-color: #FFFFFF;
+        transition: all 0.4s ease;
+        &:hover{
+          box-shadow: $website-shadow;
+          border-radius: 10px;
+          transform: scale(1.05);
+        }
+        &__img{
+          margin-top: 20px;
+          margin-left: 100px;
+          width: 115px;
+          height: 35px;
+          object-fit: cover;
+        }
+        &__text{
+          margin-left: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      .netflix{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 360px;
+        height: 200px;
+        background-color: #FFFFFF;
+        transition: all 0.4s ease;
+        &:hover{
+          box-shadow: $website-shadow;
+          border-radius: 10px;
+          transform: scale(1.05);
+        }
+        &__img{
+          
+          margin-top: 20px;
+          margin-left: 100px;
+          width: 115px;
+          height: 33px;
+          object-fit: cover;
+        }
+        &__text{
+          
+          margin-left: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      .airbnb{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 360px;
+        height: 200px;
+        background-color: #FFFFFF;
+        transition: all 0.4s ease;
+        &:hover{
+          box-shadow: $website-shadow;
+          border-radius: 10px;
+          transform: scale(1.05);
+        }
+        img{
+          width: 115px;
+          height: 33px;
+          object-fit: contain;
+          margin-left: 100px;
+          margin-top: 20px;
+          &__img{
+            width: 100%;
+          }
+        }
+       &__text{
+        
+          margin-left: 10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+       }
+      }
+    }
+  }
+ }     

@@ -1,0 +1,150 @@
+.new {
+  margin-top: 80px;
+  background-color: #f9f9f9;
+  &__content {
+    &__el {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 8px;
+      &__title {
+        @include title($black, 600);
+        font-size: 38px;
+      }
+      &__text {
+        @include text($color);
+      }
+    }
+    &__wrap {
+      margin-top: 80px;
+
+      .fromer {
+        display: flex;
+        justify-content: space-evenly;
+        gap: 30px;
+
+        .fromer__mode {
+          width: 500px;
+          min-height: 195px;
+          background: $white;
+          padding: 18px 20px;
+          border-radius: 12px;
+          margin-top: 20px;
+          box-shadow: $card-shadow;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 24px;
+
+          &__img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+          }
+          &__simple {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            .free {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              font-weight: 500;
+              font-size: 24px;
+
+              &__subtitle {
+                color: $black;
+              }
+
+              &__span {
+                font-size: 18px;
+                font-weight: 500;
+                color: $green;
+              }
+            }
+
+            &__text {
+              color: $color;
+              font-size: 16px;
+              font-weight: 400;
+            }
+
+            .free__btn {
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              margin-top: 10px;
+              .link1 {
+                padding: 8px 8px;
+                background-color: $blue2;
+                color: $blue;
+                border-radius: 4px;
+                &:active {
+                  transform: scale(0.95);
+                }
+              }
+              .link2 {
+                padding: 8px 8px;
+                background-color: $blue2;
+                color: $blue;
+                border-radius: 4px;
+                &:active {
+                  transform: scale(0.95);
+                }
+              }
+            }
+          }
+        }
+      }
+      .new__content__master {
+        margin-top: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 10px;
+        .mind__mode {
+          width: 500px;
+          min-height: 195px;
+          background: $white;
+          padding: 18px 20px;
+          border-radius: 12px;
+          box-shadow: $card-shadow;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 24px;
+          &__simple{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+          }
+          }
+        }
+      }
+    }
+    
+  }
+
+
+
+
+
+.new__btnnn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+
+  &__link{
+    padding: 9px 40px;
+    background-color: $btn-bg;
+    box-shadow: $btn-shadow;
+    color: $white;
+    border-radius: 8px;
+
+    &:active{
+      transform: scale(0.95);
+    }
+  }
+}
